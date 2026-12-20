@@ -7,7 +7,8 @@ An end-to-end Excel analytics project that cleans, transforms, and analyzes e-co
 ## 📑 Table of Contents
 
 * [Project Overview](#-project-overview)
-* [Objectives](#-objectives)
+* [Project Objectives](#-project-objectives)
+* [Tools and Technologies](#-tools-and-technologies)
 * [Repository Structure](#-repository-structure)
 * [Data Sources](#-data-sources)
 * [Data Cleaning](#-data-cleaning)
@@ -16,9 +17,9 @@ An end-to-end Excel analytics project that cleans, transforms, and analyzes e-co
 * [Dashboard Insights](#-dashboard-insights)
 * [Types of Analytics](#-types-of-analytics)
 * [Recommendations](#-recommendations)
-* [Conclusion](#-conclusion)
-* [Tools \& Technologies](#-tools--technologies)
+* [Project Screenshots](#-project-screenshots)
 * [Key Learnings](#-key-learnings)
+* [Conclusion](#-conclusion)
 * [Author](#-author)
 * [Acknowledgement](#-acknowledgement)
 
@@ -39,7 +40,7 @@ This project combines sales transactions with customer, product, and store infor
 
 ---
 
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 * Measure overall sales, order volume, units sold, unique customers, and average discount.
 * Identify year-wise and month-wise sales patterns within the available date range.
@@ -49,18 +50,27 @@ This project combines sales transactions with customer, product, and store infor
 
 ---
 
+## 🛠️ Tools & Technologies
+
+* Microsoft Excel
+* Power Query
+* Advanced Excel formulas and structured table references
+* Pivot Tables, Pivot Charts, and Slicers
+
+---
+
 ## 📁 Repository Structure
 
 ```text
 📦 Excel_E-Commerce_Sales_Performance_Analysis
- ┣ 📂 Dashboard
- ┃ ┗ 📄 E-Commerce_Sales_Performance_Dashboard.xlsx                  # Main dashboard workbook (all stages)
- ┣ 📂 Cleaned_Dataset
- ┃ ┗ 📄 Ecommerce_Sales_Data_Cleaning_and_Transformation.xlsx        # Cleaned dataset
- ┣ 📂 Raw_Dataset
- ┃ ┗ 📄 Ecommerce_Sales_Raw_Dataset.xlsx                             # Raw dataset
  ┣ 📂 Analysis_Report
  ┃ ┗ 📄 Ecommerce_Sales_Performance_Analysis_Report.pdf              # Project documentation
+ ┣ 📂 Cleaned_Dataset
+ ┃ ┗ 📄 Ecommerce_Sales_Data_Cleaning_and_Transformation.xlsx        # Cleaned dataset
+ ┣ 📂 Dashboard
+ ┃ ┗ 📄 E-Commerce_Sales_Performance_Dashboard.xlsx                  # Main dashboard workbook (all stages)
+ ┣ 📂 Raw_Dataset
+ ┃ ┗ 📄 Ecommerce_Sales_Raw_Dataset.xlsx                             # Raw dataset
  ┣ 📂 Screenshots
  ┃ ┗ 📂 Ecommerce_Pivot_Table_Charts
  ┃   ┗ 🖼️ *.png                                                      # Pivot table and chart screenshots
@@ -291,20 +301,11 @@ The dashboard identifies performance gaps but **does not establish their causes*
 
 ---
 
-## 🏁 Conclusion
+## 📷 Project Screenshots
 
-The analysis evaluates **2,000 e-commerce transactions** across customer, product, and store dimensions. Sports and Electronics, the North, South, and East regions, and PayPal transactions show strong contributions, while the **West region** records the lowest sales share. Transaction amounts follow a right-skewed distribution, and year-wise comparisons require caution because 2023 and 2025 are partial years.
+### E-Commerce Sales Performance Dashboard
 
-Recommended next steps: deeper regional analysis, profitability measurement, consistent period comparisons, and validated forecasting.
-
----
-
-## 🛠️ Tools & Technologies
-
-* Microsoft Excel
-* Power Query
-* Advanced Excel formulas and structured table references
-* Pivot Tables, Pivot Charts, and Slicers
+![E-Commerce Sales Performance Dashboard](E-commerce_Sales_Dashboard.png)
 
 ---
 
@@ -320,14 +321,20 @@ Recommended next steps: deeper regional analysis, profitability measurement, con
 
 ---
 
+## 🏁 Conclusion
+
+The analysis evaluates **2,000 e-commerce transactions** across customer, product, and store dimensions. Sports and Electronics, the North, South, and East regions, and PayPal transactions show strong contributions, while the **West region** records the lowest sales share. Transaction amounts follow a right-skewed distribution, and year-wise comparisons require caution because 2023 and 2025 are partial years.
+
+---
+
 ## 👤 Author
 
 **Manikandan S**
 
-Aspiring Data Analyst | Learning Excel and developing practical data analysis projects.
+Aspiring Data Analyst | Advanced Excel | SQL | Power BI | Tableau | Python | Data Visualization & Business Insights
 
-* 🔗 LinkedIn: https://www.linkedin.com/in/manikandan042/
-* 💻 GitHub: https://github.com/ManikandanSuriyakumar
+* 🔗 LinkedIn: [https://www.linkedin.com/in/manikandan042/](https://www.linkedin.com/in/manikandan042/)
+* 💻 GitHub: [https://github.com/ManikandanSuriyakumar](https://github.com/ManikandanSuriyakumar)
 * 📧 Email: manisuriyakumar042@gmail.com
 
 ---
