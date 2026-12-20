@@ -50,7 +50,7 @@ This project combines sales transactions with customer, product, and store infor
 
 ---
 
-## 🧰 Tools & Technologies
+## 🧰 Tools and Technologies
 
 * Microsoft Excel
 * Power Query
