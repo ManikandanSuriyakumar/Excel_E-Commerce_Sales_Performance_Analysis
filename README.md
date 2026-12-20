@@ -6,26 +6,26 @@ An end-to-end Excel analytics project that cleans, transforms, and analyzes e-co
 
 ## 📑 Table of Contents
 
-* [Project Overview](#-project-overview)
-* [Project Objectives](#-project-objectives)
-* [Tools and Technologies](#-tools-and-technologies)
-* [Repository Structure](#-repository-structure)
-* [Data Sources](#-data-sources)
-* [Data Cleaning](#-data-cleaning)
-* [Data Transformation](#-data-transformation)
-* [Exploratory Data Analysis](#-exploratory-data-analysis)
-* [Dashboard Insights](#-dashboard-insights)
-* [Types of Analytics](#-types-of-analytics)
-* [Recommendations](#-recommendations)
-* [Project Screenshots](#-project-screenshots)
-* [Key Learnings](#-key-learnings)
-* [Conclusion](#-conclusion)
-* [Author](#-author)
-* [Acknowledgement](#-acknowledgement)
+* [📖 Project Overview](#-project-overview)
+* [🎯 Project Objectives](#-project-objectives)
+* [🧰 Tools and Technologies](#-tools-and-technologies)
+* [📁 Repository Structure](#-repository-structure)
+* [📊 Data Sources](#-data-sources)
+* [🧹 Data Cleaning](#-data-cleaning)
+* [⚙️ Data Transformation](#-data-transformation)
+* [🔍 Exploratory Data Analysis](#-exploratory-data-analysis)
+* [💡 Dashboard Insights](#-dashboard-insights)
+* [🧮 Types of Analytics](#-types-of-analytics)
+* [✅ Recommendations](#-recommendations)
+* [📷 Project Screenshots](#-project-screenshots)
+* [📚 Key Learnings](#-key-learnings)
+* [🏁 Conclusion](#-conclusion)
+* [👤 Author](#-author)
+* [🙏 Acknowledgement](#-acknowledgement)
 
 ---
 
-## 📌 Project Overview
+## 📖 Project Overview
 
 |Detail|Description|
 |-|-|
@@ -50,7 +50,7 @@ This project combines sales transactions with customer, product, and store infor
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🧰 Tools & Technologies
 
 * Microsoft Excel
 * Power Query
@@ -80,7 +80,7 @@ This project combines sales transactions with customer, product, and store infor
 
 ---
 
-## 🗂️ Data Sources
+## 📊 Data Sources
 
 **Source file:** `Ecommerce_Sales_Raw_Dataset.xlsx`
 **Timeline:** 14 October 2023 – 13 October 2025
@@ -155,7 +155,7 @@ Cleaned_Total_Amount = IF(ISBLANK([@[Total_Amount]]), [@Quantity]*[@[Unit_Price]
 
 ---
 
-## 🔄 Data Transformation
+## ⚙️ Data Transformation
 
 * Created `Order_Year` using `YEAR(Order_Date)`.
 * Created `Order_Month` using `TEXT(Order_Date, "mmm-yyyy")`.
@@ -167,7 +167,7 @@ Cleaned_Total_Amount = IF(ISBLANK([@[Total_Amount]]), [@Quantity]*[@[Unit_Price]
 
 ---
 
-## 📊 Exploratory Data Analysis
+## 🔍 Exploratory Data Analysis
 
 **Dashboard workbook:** `E-Commerce_Sales_Performance_Dashboard.xlsx`
 
@@ -246,7 +246,7 @@ The dashboard contains **5 KPI measures** and **7 chart views** covering monthly
 
 ---
 
-## 🧠 Types of Analytics
+## 🧮 Types of Analytics
 
 ### 1. Descriptive — *What happened?*
 
@@ -339,7 +339,7 @@ Aspiring Data Analyst | Advanced Excel | SQL | Power BI | Tableau | Python | Dat
 
 ---
 
-## 📚 Acknowledgement
+## 🙏 Acknowledgement
 
 This Project is developed for educational and learning purposes to demonstrates end-to-end data analysis in Excel: data cleaning and transformation, descriptive analysis, formula-based imputation of missing values, and an interactive PivotTable-driven dashboard with KPIs and slicers.
 
