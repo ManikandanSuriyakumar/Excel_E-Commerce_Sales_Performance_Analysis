@@ -16,7 +16,7 @@ An end-to-end Excel analytics project that cleans, transforms, and analyzes e-co
 * [🔍 Exploratory Data Analysis](#-exploratory-data-analysis)
 * [💡 Dashboard Insights](#-dashboard-insights)
 * [🧮 Types of Analytics](#-types-of-analytics)
-* [✅ Recommendations](#-recommendations)
+* [✅ Business Recommendations](#-business-recommendations)
 * [📷 Project Screenshots](#-project-screenshots)
 * [📚 Key Learnings](#-key-learnings)
 * [🏁 Conclusion](#-conclusion)
@@ -276,7 +276,7 @@ The dashboard identifies performance gaps but **does not establish their causes*
 
 ---
 
-## ✅ Recommendations
+## ✅ Business Recommendations
 
 |Area|Recommendation|
 |-|-|
